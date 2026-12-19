@@ -1,0 +1,37 @@
+<Grid Row="2" Margin="8">
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="Auto"/>
+    </Grid.ColumnDefinitions>
+
+    <Grid Column="1">
+
+        <Button Name="installBtn" 
+            FontWeight="SemiBold" 
+            ToolTip="{Binding tooltip_installBtn, TargetNullValue='Install selected apps'}"
+            Content="{Binding Install}" 
+            VerticalAlignment="Top" 
+            HorizontalAlignment="Center" 
+            Width="140" 
+            Height="40" 
+            Margin="8"/>
+
+        <Button Name="applyBtn" 
+            Visibility="Collapsed" 
+            Content="{Binding Apply}"
+            ToolTip="{Binding tooltip_applyBtn,TargetNullValue='Apply selected tweaks'}"
+            FontWeight="SemiBold" 
+            VerticalAlignment="Top" 
+            HorizontalAlignment="Left" 
+            Width="140" 
+            Height="40" 
+            Margin="8"/>
+
+    </Grid>
+
+    <Grid Column="0">
+        <TextBlock Name="statusbar" Text="{Binding Welcome}" Foreground="{DynamicResource PrimaryTextColor}" Padding="15" Width="Auto" 
+        VerticalAlignment="Center"
+        TextWrapping="Wrap"/>
+    </Grid>
+</Grid>

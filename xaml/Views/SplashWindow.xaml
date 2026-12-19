@@ -1,0 +1,26 @@
+<!--splash Window-->
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Name="splash" 
+        WindowStartupLocation="CenterScreen"
+        Topmost="True"
+        WindowStyle="None"
+        Background="Transparent"
+        AllowsTransparency="True"
+        Width="200" 
+        Height="200" 
+        ShowInTaskbar="false">
+
+        <Border Height="200" Width="200" CornerRadius="8" Background="#0366d6">
+                <StackPanel Orientation="Vertical" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="itt"
+                                FontSize="170"
+                                Foreground="white"
+                                FontFamily="Arial"
+                                FontWeight="Bold"
+                                TextAlignment="Center">
+                        </TextBlock>
+                </StackPanel>
+        </Border>
+</Window>
+<!--End splash Window-->

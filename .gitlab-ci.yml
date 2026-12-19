@@ -1,0 +1,16 @@
+
+image: alpine:latest
+
+pages:
+  stage: deploy
+
+  script:
+    - mkdir -p public
+    - cp -f itt.ps1 public/itt.ps1
+    - ls -lh public
+
+  pages:
+    publish: public
+
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
